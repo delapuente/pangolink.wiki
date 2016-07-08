@@ -3,3 +3,5 @@
 ## Offline first
 ## Platform integration
 ## Push notifications integration
+## Discussion
+## F.A.Q.
