@@ -148,7 +148,7 @@ $ git checkout manifest
 $ git clean -fd
 ```
 
-Finally, go to a custom branch:
+Finally, go to a different custom branch:
 
 ```sh
 $ git checkout workshop-adding-push-notifications
@@ -158,13 +158,15 @@ $ git checkout workshop-adding-push-notifications
 
 Take a look at the [diff](https://github.com/delapuente/pangolink/compare/manifest...notifications) and reproduce the changes in your working directory.
 
-Export an environment variable named `PANGOLINK_GCM_API_KEY` with the API key **provided in the workshop** (or [get your own]()), restart the server and reload both mobile and desktop applications. Check the output of the terminal to see how both devices register with different ids and endpoints. Now close the mobile application and use desktop to send a file to the mobile. Wait for the notification to show and tap on the notification. What happen?
+Export an environment variable named `PANGOLINK_GCM_API_KEY` with the API key **provided in the workshop** (or [get your own](https://developers.google.com/mobile/add)), restart the server and reload both mobile and desktop applications. Check the output of the terminal to see how both devices register with different ids and endpoints. Now lock the phone and use desktop to send a file to the mobile. Wait for the notification to show and tap on the notification.
 
 The slides for this lesson are in the [Getting notifications](http://delapuente.github.io/presentations/from-web-app-to-pwa/#/7) section.
 
 ### Extra
 
+Try to close the mobile application. Send it another file from the browser, tap on the notification and see what happens? Is it what you expected?
 
+Instead of simply opening or focusing Pangolink!, try to use [`Client#postMessage()`](https://developer.mozilla.org/en-US/docs/Web/API/Client/postMessage) to communicate with the client and display the list of files.
 
 ## Further discussion
 [WIP]
