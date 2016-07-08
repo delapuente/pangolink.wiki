@@ -75,11 +75,11 @@ You will see two identifiers in the form of URLs near your avatar, one in the de
 
 To allow the mobile device to send files to desktop, visit the URL provided by desktop in the mobile device. Again, add an alias (i.e. __desktop__) and accept.
 
-![Interchange the ids](https://cloud.githubusercontent.com/assets/757942/16680166/694c739a-450a-11e6-89ad-e38cdc71c380.png)
+![Interchange the ids](https://cloud.githubusercontent.com/assets/757942/16701780/b4b6b0f0-457f-11e6-8039-da2f9b0ada7a.png)
 
 Now you can send files from desktop to mobile and vice-versa. Try it! Incoming files will appear in the bottom black list. Display it by clicking on the yellow arrow.
 
-![File received](https://cloud.githubusercontent.com/assets/757942/16680216/a8771a2a-450a-11e6-90dd-acfe75829d2b.png)
+![File received](https://cloud.githubusercontent.com/assets/757942/16701859/42a99e36-4580-11e6-813c-5b5a60277e64.png)
 
 > If you don't see the received file, reload the application.
 
@@ -89,7 +89,9 @@ To debug Chrome for Android you will use Chrome Canary. Follow [this Google's gu
 
 ## Resetting the application
 
-Sadly, when working with service workers it is extremely easy to get stuck on a bugged service worker. If you want to restart the state of the application, go to the "Application" tab, then click on "Clear Storage" section. Check all the options and press "Clear site data" button. 
+Sadly, when working with service workers it is extremely easy to get stuck on a bugged service worker. If you want to restart the state of the application, go to the "Application" tab, then click on "Clear Storage" section. Check all the options and press "Clear site data" button.
+
+![Clear storage panel](https://cloud.githubusercontent.com/assets/757942/16701716/2f300bb6-457f-11e6-9690-d566e841d5d8.png)
 
 ## Offline first
 If you come from the previous section, ignore the next section. But if you want to restore the project to this specific starting point, continue reading:
