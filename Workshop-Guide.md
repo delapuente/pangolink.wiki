@@ -65,7 +65,7 @@ If it works, you will see something similar to this:
 
 Use the `https` address to open the web app in Canary:
 
-![Pangolink running in Canary](https://cloud.githubusercontent.com/assets/757942/16701994/f1335c4e-4580-11e6-8cf4-1677cbbc8e8d.png)
+![Pangolink running in Canary](https://cloud.githubusercontent.com/assets/757942/16703471/904e7ec6-458b-11e6-9f13-2cea5c9784fb.png)
 
 Grant _displaying notifications_ permissions to the application and enter your main e-mail address to setup the application in desktop.
 
@@ -75,7 +75,7 @@ You will see two identifiers in the form of URLs near your avatar, one in the de
 
 To allow the mobile device to send files to desktop, visit the URL provided by desktop in the mobile device. Again, add an alias (i.e. __desktop__) and accept.
 
-![Interchange the ids](https://cloud.githubusercontent.com/assets/757942/16702067/58063928-4581-11e6-8bdc-07ddb9ee0099.png)
+![Interchange the ids](https://cloud.githubusercontent.com/assets/757942/16703469/8922c27e-458b-11e6-9757-4b751974b968.png)
 
 Now you can send files from desktop to mobile and vice-versa. Try it! Incoming files will appear in the bottom black list. Display it by clicking on the yellow arrow.
 
