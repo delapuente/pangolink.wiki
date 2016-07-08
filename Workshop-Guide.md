@@ -54,16 +54,30 @@ $ ngrok http 8000
 ```
 
 If it works, you will see something similar to this:
+
 ![ngrok result](https://cloud.githubusercontent.com/assets/757942/16678727/711fc7f8-44ff-11e6-892c-37e1a408cd11.png)
 
 > Keep ngrok running even if you stop and restart the `node` server. Relaunching `ngrok` will generate a different URL for your web application and the former will be no longer available. If this happened to you, remember to set up Pangolink! again by following the steps in the next section.
 
 Use the `https` address to open the web app in Canary:
+
 ![Pangolink running in Canary](https://cloud.githubusercontent.com/assets/757942/16678732/76c44774-44ff-11e6-8b9d-6761d8ef5ed8.png)
 
 Grant _displaying notifications_ permissions to the application and enter your main e-mail address to setup the application in desktop.
 
-Use the same URL to visit your web application in Chrome for Android. Grant permissions and use the secondary e-mail address to setup the application in mobile (if you don't have a secondary e-mail address, just invent one. It won't have avatar but that does not matter).
+Use the same URL to visit your web application in Chrome for Android. Grant permissions and use the secondary e-mail address to setup the application in mobile (if you don't have a secondary e-mail address, just invent one. **Don't use the same**. It won't have avatar but that does not matter).
+
+You will see two identifiers in the form of URLs near your avatar, one in the desktop and the other in the phone. In order for the desktop to be able of sending files to the phone, visit the URL provided in the phone from desktop. Add an alias (i.e. __mobile__) and accept.
+
+To allow the mobile device to send files to desktop, visit the URL provided by desktop in the mobile device. Again, add an alias (i.e. __desktop__) and accept.
+
+![Interchange the ids](https://cloud.githubusercontent.com/assets/757942/16680166/694c739a-450a-11e6-89ad-e38cdc71c380.png)
+
+Now you can send files from desktop to mobile and vice-versa. Try it! Incoming files will appear in the bottom black list. Display it by clicking on the yellow arrow.
+
+![File received](https://cloud.githubusercontent.com/assets/757942/16680216/a8771a2a-450a-11e6-90dd-acfe75829d2b.png)
+
+> If you don't see the received file, reload the application.
 
 ## Offline first
 [WIP]
