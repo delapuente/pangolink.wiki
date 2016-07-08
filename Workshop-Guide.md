@@ -197,6 +197,7 @@ It is **very important** at this point to run `npm` again to install the new pus
 ```sh
 $ cd server
 $ npm install
+$ cd ..
 ```
 
 Finally, go to a different custom branch:
