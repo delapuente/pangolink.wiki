@@ -92,7 +92,45 @@ To debug Chrome for Android you will use Chrome Canary. Follow [this Google's gu
 Sadly, when working with service workers it is extremely easy to get stuck on a bugged service worker. If you want to restart the state of the application, go to the "Application" tab, then click on "Clear Storage" section. Check all the options and press "Clear site data" button. 
 
 ## Offline first
+If you come from the previous section, ignore the next section. But if you want to restore the project to this specific starting point, continue reading:
 
+### Save and reset your working directory
+
+In order to save your latest changes in the `workshop` branch, do:
+
+```sh
+$ git add .
+$ git commit -am'Saving latest changes'
+```
+
+Now checkout the `web-application` starting point:
+
+```sh
+$ git checkout web-application
+$ git clean -fd
+```
+
+Finally, go to a custom branch:
+
+```sh
+$ git checkout workshop-offline-first
+```
+
+### Hands on
+
+Take a look at the [diff](https://github.com/delapuente/pangolink/compare/web-application...offline) and reproduce the changes in your working directory. Restart the server if you need to and reload both mobile and desktop applications.
+
+Look at the "Service Workers" section to see the registered script and take a look at the "Cache Storage" section to see the Pangolink! assets cached.
+
+The slides for this lesson are in the [Getting offline](http://delapuente.github.io/presentations/from-web-app-to-pwa/#/5) section.
+
+### Extra
+
+What is the problem of this fetching strategy? Clue: supposing the local cache is always faster, what happens if now you update your gravatar?
+
+Could you implement an strategy network first that go to network and just in case the request fails, use the local cache?
+
+Which other strategies can you imagine?
 
 ## Platform integration
 If you successfully completed previous section, ignore the next section. But if you could not complete the exercise, follow these steps:
@@ -164,7 +202,7 @@ $ git checkout workshop-adding-push-notifications
 
 Take a look at the [diff](https://github.com/delapuente/pangolink/compare/manifest...notifications) and reproduce the changes in your working directory.
 
-Export an environment variable named `PANGOLINK_GCM_API_KEY` with the API key **provided in the workshop** (or [get your own](https://developers.google.com/mobile/add)), restart the server and reload both mobile and desktop applications. Check the output of the terminal to see how both devices register with different ids and endpoints. Now lock the phone and use desktop to send a file to the mobile. Wait for the notification to show and tap on the notification.
+Export an environment variable named `PANGOLINK_GCM_API_KEY` with the API key **provided in the workshop** (or [get your own](https://developers.google.com/web/updates/2015/03/push-notifications-on-the-open-web?hl=en#create-a-new-google-developer-project)), restart the server and reload both mobile and desktop applications. Check the output of the terminal to see how both devices register with different ids and endpoints. Now lock the phone and use desktop to send a file to the mobile. Wait for the notification to show and tap on the notification.
 
 The slides for this lesson are in the [Getting notifications](http://delapuente.github.io/presentations/from-web-app-to-pwa/#/7) section.
 
