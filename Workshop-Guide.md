@@ -210,7 +210,11 @@ $ git checkout workshop-adding-push-notifications
 
 Take a look at the [diff](https://github.com/delapuente/pangolink/compare/manifest...notifications) and reproduce the changes in your working directory.
 
-Export an environment variable named `PANGOLINK_GCM_API_KEY` with the API key **provided in the workshop** (or [get your own](https://developers.google.com/web/updates/2015/03/push-notifications-on-the-open-web?hl=en#create-a-new-google-developer-project)), restart the server and reload both mobile and desktop applications. Check the output of the terminal to see how both devices register with different ids and endpoints. Now lock the phone and use desktop to send a file to the mobile. Wait for the notification to show and tap on the notification.
+Export an environment variable named `PANGOLINK_GCM_API_KEY` with the API key **provided in the workshop** (or [get your own](https://developers.google.com/web/updates/2015/03/push-notifications-on-the-open-web?hl=en#create-a-new-google-developer-project)), restart the server and reload both mobile and desktop applications.
+
+![Endpoints](https://cloud.githubusercontent.com/assets/757942/16703415/dde979c0-458a-11e6-92f6-d8ceefd29453.png)
+
+Check the output of the terminal to see how both devices register with different ids and endpoints. Now lock the phone and use desktop to send a file to the mobile. Wait for the notification to show and tap on the notification.
 
 The slides for this lesson are in the [Getting notifications](http://delapuente.github.io/presentations/from-web-app-to-pwa/#/7) section.
 
