@@ -75,7 +75,7 @@ You will see two identifiers in the form of URLs near your avatar, one in the de
 
 To allow the mobile device to send files to desktop, visit the URL provided by desktop in the mobile device. Again, add an alias (i.e. __desktop__) and accept.
 
-![Interchange the ids](https://cloud.githubusercontent.com/assets/757942/16701780/b4b6b0f0-457f-11e6-8039-da2f9b0ada7a.png)
+![Interchange the ids](https://cloud.githubusercontent.com/assets/757942/16702067/58063928-4581-11e6-8bdc-07ddb9ee0099.png)
 
 Now you can send files from desktop to mobile and vice-versa. Try it! Incoming files will appear in the bottom black list. Display it by clicking on the yellow arrow.
 
