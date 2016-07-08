@@ -148,6 +148,12 @@ $ git checkout manifest
 $ git clean -fd
 ```
 
+It is **very important** at this point to run `npm` again to install the new push dependencies.
+
+```sh
+$ npm install
+```
+
 Finally, go to a different custom branch:
 
 ```sh
