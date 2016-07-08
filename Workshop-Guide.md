@@ -1,4 +1,6 @@
 ## Prerequisites
+To complete this workshop you will need a laptop, preferably with Linux or OSX, an Android phone and a USB wire to connect the phone with the laptop.
+
 Before attending the workshop, ensure you have registered in the services below and you have all the software properly installed. It's convenient if you try to complete the next section, [Set up the environment](#set-up-the-environment), too.
 
 Install [git](https://git-scm.com/), [`node 6.x`](https://nodejs.org/en/) and [`bower`](https://bower.io/) on your system. If you never used git before, [practice a little on-line](https://try.github.io/levels/1/challenges/1).
@@ -47,6 +49,8 @@ $ node server/index.js
 
 > If you can not start the server because your port is in use or you are a power user and want to simply use another port, edit `server/index.js`, line `92` and replace port `8000` for whatever you want. Just notice ports under `1024` require super user permissions.
 
+In case you want stop the server, **press `ctrl+c`** in the terminal.
+
 You can now open your application and visit `localhost:800` but since Pangolink! is a sharing web application, **it is strongly recommended** you open an `https` tunnel in the Internet and use that address:
 
 ```sh
@@ -79,14 +83,88 @@ Now you can send files from desktop to mobile and vice-versa. Try it! Incoming f
 
 > If you don't see the received file, reload the application.
 
+## Debugging the mobile application
+
+To debug Chrome for Android you will use Chrome Canary. Follow [this Google's guide](https://developers.google.com/web/tools/chrome-devtools/debug/remote-debugging/remote-debugging?hl=en) to setup your environment.
+
+## Resetting the application
+
+Sadly, when working with service workers it is extremely easy to get stuck on a bugged service worker. If you want to restart the state of the application, go to the "Application" tab, then click on "Clear Storage" section. Check all the options and press "Clear site data" button. 
+
 ## Offline first
-[WIP]
+
 
 ## Platform integration
-[WIP]
+If you successfully completed previous section, ignore the next section. But if you could not complete the exercise, follow these steps:
+
+### Save and reset your working directory
+
+In order to save your latest changes in the `workshop` branch, do:
+
+```sh
+$ git add .
+$ git commit -am'Saving latest changes'
+```
+
+Now checkout the `offline` starting point:
+
+```sh
+$ git checkout offline
+$ git clean -fd
+```
+
+Finally, go to a custom branch:
+
+```sh
+$ git checkout workshop-platform-integration
+```
+
+### Hands on
+
+Take a look at the [diff](https://github.com/delapuente/pangolink/compare/offline...manifest) and reproduce the changes in your working directory. Restart the server if you need to and reload the mobile application. You will see how the UI is colored in yellow.
+
+Now try to add the web application to your home screen by tapping on the browser menu, then tap on "Add to home screen".
+
+The slides for this lesson are in the [Integrating with the mobile platform](http://delapuente.github.io/presentations/from-web-app-to-pwa/#/6) section.
+
+### Extra
+
+Experiment changing the `background_color`, the `theme_color` (and meta tag), `orientation` and `display` properties.
+
+What happen if you would add a new friend to the mobile app?
 
 ## Push notifications integration
-[WIP]
+In order to save your latest changes in the `workshop-platform-integration` branch, do:
+
+```sh
+$ git add .
+$ git commit -am'Saving latest changes'
+```
+
+Now checkout the `manifest` starting point:
+
+```sh
+$ git checkout manifest
+$ git clean -fd
+```
+
+Finally, go to a custom branch:
+
+```sh
+$ git checkout workshop-adding-push-notifications
+```
+
+### Hands on
+
+Take a look at the [diff](https://github.com/delapuente/pangolink/compare/manifest...notifications) and reproduce the changes in your working directory.
+
+Export an environment variable named `PANGOLINK_GCM_API_KEY` with the API key **provided in the workshop** (or [get your own]()), restart the server and reload both mobile and desktop applications. Check the output of the terminal to see how both devices register with different ids and endpoints. Now close the mobile application and use desktop to send a file to the mobile. Wait for the notification to show and tap on the notification. What happen?
+
+The slides for this lesson are in the [Getting notifications](http://delapuente.github.io/presentations/from-web-app-to-pwa/#/7) section.
+
+### Extra
+
+
 
 ## Further discussion
 [WIP]
