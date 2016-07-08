@@ -65,7 +65,7 @@ If it works, you will see something similar to this:
 
 Use the `https` address to open the web app in Canary:
 
-![Pangolink running in Canary](https://cloud.githubusercontent.com/assets/757942/16678732/76c44774-44ff-11e6-8b9d-6761d8ef5ed8.png)
+![Pangolink running in Canary](https://cloud.githubusercontent.com/assets/757942/16701994/f1335c4e-4580-11e6-8cf4-1677cbbc8e8d.png)
 
 Grant _displaying notifications_ permissions to the application and enter your main e-mail address to setup the application in desktop.
 
