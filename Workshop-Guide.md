@@ -124,6 +124,10 @@ Take a look at the [diff](https://github.com/delapuente/pangolink/compare/web-ap
 
 Look at the "Service Workers" section to see the registered script and take a look at the "Cache Storage" section to see the Pangolink! assets cached.
 
+![Registered service workers](https://cloud.githubusercontent.com/assets/757942/16702706/75306aba-4585-11e6-8c34-c2385cc5a7de.png)
+
+![Cache Storage](https://cloud.githubusercontent.com/assets/757942/16702702/69478dd2-4585-11e6-959f-02304eb0f9b7.png)
+
 The slides for this lesson are in the [Getting offline](http://delapuente.github.io/presentations/from-web-app-to-pwa/#/5) section.
 
 ### Extra
